@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+<a href="index.html">Home</a>
+
+<hr>
+
+<h2>Login</h2>
+
+Email:
+<input type="text" id="email"><br><br>
+
+Password:
+<input type="password" id="pass"><br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+    var e = document.getElementById("email").value;
+    var p = document.getElementById("pass").value;
+
+    if(e == "" || p == "") {
+        alert("Enter all details");
+    } else {
+        alert("Login Successful");
+        console.log(e);
+    }
+}
+</script>
+
+</body>
+</html>

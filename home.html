@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+<a href="index.html">Home</a> |
+<a href="home.html">Products</a> |
+<a href="login.html">Login</a>
+<hr>
+<h2>Products</h2>
+<div>
+    <h3>Mobile Phone</h3>
+    <img src="nani1.jpg" width="300">
+    <p>Price: 15000</p>
+    <button onclick="addCart('Mobile Phone')">Add to Cart</button>
+</div>
+
+<hr>
+
+<div>
+    <h3>Laptop</h3>
+    <img src="nani3.jpeg" width="300">
+    <p>Price: 50000</p>
+    <button onclick="addCart('Laptop')">Add to Cart</button>
+</div>
+
+<script>
+var count = 0;
+function addCart(item) {
+    count = count + 1;
+    alert(item + " added to cart");
+    console.log("Cart Count: " + count);
+}
+</script>
+
+</body>
+</html>
